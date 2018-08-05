@@ -6,4 +6,4 @@
 
 **Q:** **I want to create my own bootstrap.dat!**
 
-**A:** No problem. Just follow the tutorial regarding the *linearize* script from [here](https://github.com/Actinium-project/Actinium/tree/master/contrib/linearize). You will need a Python Script interpreter to create it.
+**A:** No problem. Just follow the tutorial regarding the *linearize* script from [here](https://github.com/Actinium-project/Actinium/tree/master/contrib/linearize). You will need a [Python Script interpreter](https://www.python.org/) to execute it.
