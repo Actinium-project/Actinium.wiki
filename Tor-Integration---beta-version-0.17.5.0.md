@@ -1,6 +1,6 @@
 ### Tor Integration - upcoming version 0.17.5.0 - beta testing
 
-We are currently testing a new version that uses integrated Tor libraries.
+We are currently testing a new version that uses **integrated Tor libraries**.
 
 You can download the macOS DMG from [here](https://mega.nz/#!CbYBxABQ!kkA_42PYDyWwAQ2qDcA3RBrw4bQTLCvVsBCkRZsFLPs) or compile it yourself from this [branch](https://github.com/Actinium-project/Actinium/tree/tor-integration).
 
