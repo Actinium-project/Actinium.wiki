@@ -4,9 +4,10 @@ We are currently testing a new version that uses integrated Tor libraries.
 
 You can download the macOS DMG from [here](https://mega.nz/#!CbYBxABQ!kkA_42PYDyWwAQ2qDcA3RBrw4bQTLCvVsBCkRZsFLPs) or compile it yourself from this [branch](https://github.com/Actinium-project/Actinium/tree/tor-integration).
 
-To successfully compile the Tor libraries, which are located under *tor*, you must have openssl development libraries installed. On Linux systems they're usually called openssl-dev. 
+To successfully compile the Tor libraries, which are located under *tor*, you must have openssl development libraries installed. On Linux systems they're usually called ´openssl-dev´. 
 
-To activate Tor transport one must enter *torenabled=1* into the Actinium.conf
+To activate Tor transport one must enter ´torenabled=1´ into the Actinium.conf
+
 Additionally, it is possible to activate **Pluggable Transports**: *OBFS4* and *Meek* 
 
 Those can help circumvent Tor-Filtering in certain countries (China, Russia etc.).
