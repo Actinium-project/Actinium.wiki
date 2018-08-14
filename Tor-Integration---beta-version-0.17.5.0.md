@@ -19,7 +19,7 @@ To activate Pluggable Transports use one of the following options in your Actini
 * `torplugin=obfs4`
 * `torplugin=meek`
 
-You will also have to setup proper *Bridges* in your torrc which is located in the `Actinium/tor` folder.
+You will also have to setup proper *Bridges* in your `torrc` which is located in the `Actinium/tor` folder.
 
 Consult [Tor docs](https://www.torproject.org/docs/bridges.html.en) for more information on Bridges and how to configure them.
 
