@@ -16,16 +16,17 @@ Users in countries that don't filter Tor traffic **should not use them** as they
 
 To activate Pluggable Transports use one of the following options in your Actinium.conf:
 
-* torplugin=obfs4
-* torplugin=meek
+* `torplugin=obfs4`
+* `torplugin=meek`
 
-You will also have to setup proper *Bridges* in your torrc which is located in the Actinium/tor folder.
+You will also have to setup proper *Bridges* in your torrc which is located in the `Actinium/tor` folder.
+
 Consult [Tor docs](https://www.torproject.org/docs/bridges.html.en) for more information on Bridges and how to configure them.
 
-Windows users can get the *obfs4proxy.exe* and *meek-client.exe* by simply downloading the standard Tor distribution. 
+Windows users can get the *obfs4proxy.exe* and *meek-client.exe* by simply downloading the standard [Tor distribution](https://www.torproject.org/projects/torbrowser.html.en). 
 
 However, it is also needed to provide the full path to those binaries when running under Windows. 
 
-For that set the parameter *torpluginpath=PLUGGABLE_TRANSPORT_PATH* in Actinium.conf
+For that set the parameter `torpluginpath=PLUGGABLE_TRANSPORT_PATH` in Actinium.conf
 
 Linux & Mac users don't have to provide those paths as they will be selected automatically.
