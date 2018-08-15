@@ -2,9 +2,21 @@
 
 We are currently testing a new version that uses **integrated Tor libraries**.
 
-You can download the macOS DMG from [here](https://mega.nz/#!CbYBxABQ!kkA_42PYDyWwAQ2qDcA3RBrw4bQTLCvVsBCkRZsFLPs) or compile it yourself from this [branch](https://github.com/Actinium-project/Actinium/tree/tor-integration).
+You can download the **macOS DMG** from [here](https://mega.nz/#!CbYBxABQ!kkA_42PYDyWwAQ2qDcA3RBrw4bQTLCvVsBCkRZsFLPs) or compile it yourself from this [branch](https://github.com/Actinium-project/Actinium/tree/tor-integration).
+
+**Windows ZIP file** containing the binaries and tor-enabled *Actinium.conf* can be found [here](https://mega.nz/#!yL5niZRR!s0YTrOJ3f4l8b1mY-KncmSUENySSsy0tFzUkpvQkYYs).
+
+Don't forget to put the Actinium.conf from ZIP file into your AppData\Roaming\Actinium folder to activate integrated Tor.
+
+--------
+
+## Compilation
 
 To successfully compile the Tor libraries, which are located under *tor*, you must have openssl development libraries installed. On Linux systems they're usually called `openssl-dev`. 
+
+---------
+
+## Usage
 
 To activate Tor transport one must enter `torenabled=1` into the Actinium.conf
 
