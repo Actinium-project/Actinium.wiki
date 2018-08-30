@@ -120,3 +120,5 @@ This is it! You are now running a **Lightning Network** node.
 Now it's time **to fund** your LN-node and learn how to create invoices. 
 
 [Start here](https://github.com/Actinium-project/acm-lightning#opening-a-channel-on-the-bitcoin-testnet) and have fun with the Lightning Network! 
+
+After you have learned how to create channels and fund them you can go here to get [a list of Actinium's Project LN-nodes](https://github.com/Actinium-project/Actinium/wiki/Official-Lightning-Nodes) to connect with. This is not mandatory as you can also build up your own little network, but the more nodes create a *mesh structure* the better for later routing and anonymity.
