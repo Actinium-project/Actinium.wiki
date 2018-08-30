@@ -1,4 +1,4 @@
-### How to run a Lightning Network with Actinium
+### How to run a Lightning Network node with Actinium
 
 #### Prerequisites
 
