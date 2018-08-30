@@ -72,7 +72,7 @@ First, make sure that you have a running Actinium daemon **Actiniumd** that acce
 
 * **Starting Lightning Network's daemon**
 
-Go to your acm-lightning directory and type `lightningd/lightningd`. If you have configured daemon's logfile like in the example above you can now check its contents with `cat /path/to/.lightning/lightning.log`. You should see an output similar to this:
+Go to your acm-lightning directory and type `lightningd/lightningd --conf=$HOME/.lightning/conf`. If you have configured daemon's logfile like in the example above you can now check its contents with `cat /path/to/.lightning/lightning.log`. You should see an output similar to this:
 
 ```shell
 2018-08-30T11:02:03.044Z acm-lightning Creating database
