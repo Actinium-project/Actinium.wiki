@@ -66,3 +66,28 @@ Therefore, you should only put funds that you won't need to move on the blockcha
     }
   ], 
 ```
+----
+```shell
+"id": "038201a9f3df0a6544fad19dfac4162d3f2c3fb21440b78c0e2d23ca5836fbfacb", 
+  "alias": "ACM-NODE-3", 
+  "color": "008400", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "140.82.36.38", 
+      "port": 9735
+    }
+  ], 
+  "binding": [
+    {
+      "type": "ipv6", 
+      "address": "::", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv4", 
+      "address": "0.0.0.0", 
+      "port": 9735
+    }
+  ], 
+```
