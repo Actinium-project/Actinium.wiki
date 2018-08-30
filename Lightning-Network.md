@@ -60,7 +60,7 @@ lightning-dir=/my/default/.lightning
 daemon
 ```
 
-The above RPC & port settings are similar to those from Actinium.conf. Take care of providing proper default paths to the default `.lightning` directory. By default it would be your $HOME directory, like `/home/username/.lightning``
+The above RPC & port settings are similar to those from Actinium.conf. Take care of providing proper default paths to the `.lightning` directory. By default it would be your $HOME directory, like `/home/username/.lightning``
 
 The last entry `daemon` **must not** have any value appended, like =1 or =true. Just leave it as it is to activate **lightningd** in `daemon mode` and give up the control of the console.  
 
