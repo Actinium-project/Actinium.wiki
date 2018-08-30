@@ -1,5 +1,3 @@
-## Official Lightning Nodes
-
 >>> Beware: LN-nodes run on our **mainnet** and function like *hot wallets*! 
 Therefore, you should only put funds that you won't need to move on the blockchain in the near future.
 
