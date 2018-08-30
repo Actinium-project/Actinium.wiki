@@ -1,0 +1,70 @@
+## Official Lightning Nodes
+
+>>> Beware: LN-nodes run on our **mainnet** and function like *hot wallets*! 
+Therefore, you should only put funds that you won't need to move on the blockchain in the near future.
+
+### Nodes List
+
+* This was the original node used to test our `acm-lightning` port
+
+```shell
+"id": "03b223c3f9881f906aa79d15db221384f1261adb387f40ab58629862bd3e34d5a3", 
+  "alias": "ACM-LIGHTNING-NODE-ONE", 
+  "color": "008000", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "199.247.20.84", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv6", 
+      "address": "2001:19f0:6c01:195c:5400:1ff:fe9d:8428", 
+      "port": 9735
+    }
+  ]
+```
+----
+```shell
+  "id": "026f2a130cdbaaabf5e6171fbd298ab28165743ae400eec227761d27fbbe2c5a97", 
+  "alias": "ACM-NODE-1", 
+  "color": "008200", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "104.156.231.46", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv6", 
+      "address": "2001:19f0:ac01:1fa0:5400:1ff:fe78:5e49", 
+      "port": 9735
+    }
+  ]
+```
+----
+
+```shell
+ "id": "0368ac25e288e6f3877f85c6f5087c741fe7ae98487dec9b83f085ea2e2ae6d203", 
+  "alias": "ACM-NODE-2", 
+  "color": "008300", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "45.63.92.210", 
+      "port": 9735
+    }
+  ], 
+  "binding": [
+    {
+      "type": "ipv6", 
+      "address": "::", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv4", 
+      "address": "0.0.0.0", 
+      "port": 9735
+    }
+  ], 
+```
