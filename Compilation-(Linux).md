@@ -3,4 +3,5 @@
 **A**: Use `LIBS="-lcap -lseccomp"` as parameter in your `./configure` command. We support TOR and this package needs some extra libraries. Additionally, `libcap-dev` and `libseccomp-dev` should be available on your system.
 
 **Q**: *I tried to compile with buildall.sh but it keeps throwing errors!*
-**A**: `buildall.sh` is for Windows Susbsystem for Linux (WSL), an Ubuntu variant runnin inside Windows. Linux users must compile Actinium by using the standard procedure: `./autogen.sh`, `./configure`, and `make`.
+
+**A**: `buildall.sh` is for **Windows Subsystem for Linux** (WSL) only. Linux users must compile Actinium by using the standard procedure: `./autogen.sh`, `./configure`, and `make`.
