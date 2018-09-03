@@ -91,3 +91,33 @@ Therefore, you should only put funds that you can afford to lose.
     }
   ], 
 ```
+----
+```shell
+{
+  "id": "02a830ce8814eed30a6046dc99431e5f2e8dca56d81cdeb62fa836699a8b51d422", 
+  "alias": "ACM-NODE-4", 
+  "color": "008500", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "217.163.23.22", 
+      "port": 9735
+    }
+  ], 
+  "binding": [
+    {
+      "type": "ipv6", 
+      "address": "::", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv4", 
+      "address": "0.0.0.0", 
+      "port": 9735
+    }
+  ], 
+  "version": "v0.6.1rc1-14-g9d851b1", 
+  "blockheight": 81654, 
+  "network": "actinium"
+}
+```
