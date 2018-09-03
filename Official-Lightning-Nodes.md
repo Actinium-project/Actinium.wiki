@@ -121,3 +121,33 @@ Therefore, you should only put funds that you can afford to lose.
   "network": "actinium"
 }
 ```
+----
+```shell
+{
+  "id": "03337733e4829ee1a21346986c448fd32865e16e2d241a903b93b2b3b68bc648a7", 
+  "alias": "ACM-NODE-5", 
+  "color": "008600", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "140.82.32.54", 
+      "port": 9735
+    }
+  ], 
+  "binding": [
+    {
+      "type": "ipv6", 
+      "address": "::", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv4", 
+      "address": "0.0.0.0", 
+      "port": 9735
+    }
+  ], 
+  "version": "v0.6.1rc1-14-g9d851b1", 
+  "blockheight": 81664, 
+  "network": "actinium"
+}
+```
