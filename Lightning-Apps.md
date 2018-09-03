@@ -1,5 +1,9 @@
 ## Using the Spark-Wallet App with our Lightning Network
 
+**IMPORTANT**: If you are not a developer, then ignore the following installation instructions and simply install the Spark-Wallet node package with `npm install -g spark-wallet`.
+
+------------
+
 * You should first install `nodejs` by following [this tutorial](https://nodejs.org/en/download/package-manager/).
 * Then clone Spark-Wallet with `git clone https://github.com/shesek/spark-wallet.git`
 * Go into the newly created directory and run `npm install` to get all needed node packages.
