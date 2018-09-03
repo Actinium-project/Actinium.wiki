@@ -4,9 +4,16 @@
 
 ------------
 
+### Installation
+
 * You should first install `nodejs` by following [this tutorial](https://nodejs.org/en/download/package-manager/).
 * Then clone Spark-Wallet with `git clone https://github.com/shesek/spark-wallet.git`
 * Go into the newly created directory and run `npm install` to get all needed node packages.
+
+------------
+
+### Configuration
+
 * Create a new directory in your $HOME, e.g. /home/username/.spark-wallet
 * Create a new file `config` in this directory with these entries:
 
