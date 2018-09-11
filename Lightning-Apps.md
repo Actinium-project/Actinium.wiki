@@ -35,5 +35,5 @@ The username/password from `.spark-wallet/conf` are now needed to logon.
 
 This is how the app will look like (*the payment entries will be different*)
 
-![console spark](https://img3.picload.org/image/dliowlal/screenshot2018-09-03at13.12.05.png)
+![console spark](https://raw.githubusercontent.com/Actinium-project/ACM-Designs/master/random/spark_wallet_ui.png)
 
