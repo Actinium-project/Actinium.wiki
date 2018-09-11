@@ -3,6 +3,8 @@ Therefore, you should only put funds that you can afford to lose.
 
 ### Nodes List
 
+https://ln-explorer.actinium.org
+
 * This was the original node used to test our `acm-lightning` port
 
 ```shell
