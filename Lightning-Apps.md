@@ -27,7 +27,7 @@ port=9737
 
 Now start `spark-wallet` by executing `npm start`. You will see outputs similar to this:
 
-![outputs](https://img2.picload.org/image/dliowrda/spark_wallet.png)
+![outputs](https://raw.githubusercontent.com/Actinium-project/ACM-Designs/master/random/start_spark_wallet.png)
 
 * Now you can connect with your Spark Application via [browser](http://localhost:9737/)
 
