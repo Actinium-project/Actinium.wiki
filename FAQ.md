@@ -1,4 +1,4 @@
-**Q:** **The Wallet installation says it needs 20GB but I don't have that much!**
+**Q:** **The Wallet installation on my Mac says it needs 20GB but I don't have that much!**
 
 **A**: Our blockchain is not of that size and the message is a bit misleading. It only means that it could grow up to 20GB (and beyond), but not now. However, there is a separate variant of the same version 0.18.0.0 for macOS users that has a different installation message. [Download it from here](https://mega.nz/#!3HJDFCZR!rKhruQiX4wn5YoE6iJwH25gw3oyyyUsJDs_spcYPnMo) and (re)install.
 
