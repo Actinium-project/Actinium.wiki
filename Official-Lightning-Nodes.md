@@ -218,3 +218,33 @@ https://ln-explorer.actinium.org
   "network": "actinium"
 }
 ```
+----
+```shell
+{
+  "id": "03a50395413fdb9cbdb3e42a2e467524167de39d83c33f5076add8525806a3d64a", 
+  "alias": "RANFOLTU", 
+  "color": "e51c1c", 
+  "address": [
+    {
+      "type": "ipv4", 
+      "address": "45.77.197.165", 
+      "port": 9735
+    }
+  ], 
+  "binding": [
+    {
+      "type": "ipv6", 
+      "address": "::", 
+      "port": 9735
+    }, 
+    {
+      "type": "ipv4", 
+      "address": "0.0.0.0", 
+      "port": 9735
+    }
+  ], 
+  "version": "v0.6.1rc1-144-g6ee8ef2", 
+  "blockheight": 93438, 
+  "network": "actinium"
+}
+```
