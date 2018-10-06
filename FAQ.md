@@ -1,6 +1,6 @@
 **Q:** **My mobile wallet won't sync!**
 
-**A:** As mobile wallets are dependent of remote full nodes it is either a connection problem or your wallet got stuck at some of the blocks and is currently waiting for one of the available full nodes to deliver it the next block. There are two options to solve this problem: go to settings and select the *sync chain* option to resync the whole chain, or close your mobile app completely (not only the window but the process itself). Then open the app again and let it sync.
+**A:** As mobile wallets are dependent of remote full nodes it is either a connection problem or your wallet got stuck at some of the blocks and is currently waiting for one of the available full nodes to deliver the next block. There are two options to solve this problem: go to settings and select the *sync chain* option to resync the whole chain, or close your mobile app completely (not only the window but the process itself). Then open the app again and let it sync.
 
 **Q:** **The Wallet installation on my Mac says it needs 20GB but I don't have that much!**
 
