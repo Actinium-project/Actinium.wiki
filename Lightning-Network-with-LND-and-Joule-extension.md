@@ -19,7 +19,7 @@ tar -C /usr/local -xzf go1.11.5.linux-amd64.tar.gz
 brew install go@1.11
 ```
 
-Now we have to setup paths for those binaries. Open your `.bashrc` which resides in your $HOME directory and type in the following lines.
+Now we have to declare paths of those binaries. Open your `.bashrc` which resides in your $HOME directory and type in the following lines.
 
 ```shell
 export PATH=$PATH:/usr/local/go/bin
@@ -29,7 +29,7 @@ export PATH=$PATH:$GOPATH/bin
 
 Save and close `.bashrc` then type `source .bashrc` to activate these changes.
 
-Now create the directory `gocode` that you declared `.bashrc` in your home folder. 
+Now create the directory `gocode` that you declared in `.bashrc` in your home folder. 
 
 `mkdir $HOME/gocode`
 
