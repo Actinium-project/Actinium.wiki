@@ -95,7 +95,7 @@ readonlymacaroonpath = "~/.lnd/data/chain/actinium/mainnet/readonly.macaroon"
 invoicemacaroonpath = "~/.lnd/data/chain/actinium/mainnet/invoice.macaroon"
 tlscertpath="~/.lnd/tls.cert"
 tlskeypath="~/.lnd/tls.key"
-nat = true
+nat = false
 
 ; Specify the interfaces to listen on for gRPC connections.  One listen
 ; address per line.
