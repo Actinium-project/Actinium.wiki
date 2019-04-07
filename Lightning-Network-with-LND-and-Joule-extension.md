@@ -1,4 +1,4 @@
-Here we will describe a step-by-step installation of **LND**, _the Lightning Daemon_, and the modified **Joule** **extension** that can be used in Actinium’s Lightning Network.
+This article describes a step-by-step installation of **LND**, _the Lightning Daemon_, and the modified **Joule** **extension** that can be used in Actinium’s Lightning Network.
 
 _This tutorial applies to Linux and Mac, but it should also be possible to use it for Windows installations._
 
