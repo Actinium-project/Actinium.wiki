@@ -58,7 +58,7 @@ which lncli
 
 #### Take care of running the legacy version of Actinium!
 
-As LND needs certain commands only available in our legacy version you should take care of running this version of our wallet. It is recommended to use the [latest BETA](https://github.com/Actinium-project/Actinium/releases/tag/v0.18.6.0-BETA) that won't reindex the local copy of your chain, because it's compatible with the current NG variant. **macOS** users can download the DMG while Linux users would have to compile it. There is a [detailed tutorial on compilation under Linux](https://github.com/Actinium-project/Actinium/blob/master/doc/build-unix.md) available.
+As LND needs certain RPC commands only available in our legacy version you should take care of running this version of our wallet. It is recommended to use the [latest BETA](https://github.com/Actinium-project/Actinium/releases/tag/v0.18.6.0-BETA) that won't reindex the local copy of your chain, because it's compatible with the current NG variant. **macOS** users can download the DMG while Linux users would have to compile it. There is a [detailed tutorial on compilation under Linux](https://github.com/Actinium-project/Actinium/blob/master/doc/build-unix.md) available.
 
 ##### Start the Actinium wallet
 
@@ -177,7 +177,7 @@ You will get an address similar to this one:
 
 ![lncli_newaddress](https://raw.githubusercontent.com/Actinium-project/ACM-Designs/master/random/lncli_newaddress.png)
 
-Some funds to this address from your Actinium wallet, or if you are running the daemon send it with `Actinium-cli`. Here an example on how to send 10ACM.
+You will now send some funds to this address from your Actinium wallet, or if you are running the daemon send them with Actinium-cli. Here's an example on how to send 10ACM.
 
 ```shell
 Actinium-cli sendtoaddress "acm1q9q533ra3h86sve3mq2wrqvdme5hczl69ytu9lp" 10
