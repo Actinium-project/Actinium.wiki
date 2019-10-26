@@ -45,4 +45,4 @@ ld: symbol(s) not found for architecture x86_64
   "_inflateInit2_", referenced from:
 ```
 
-**A**: Add **LIBS="-lcrypto -lssl -lz" to your *./configure* call.
+**A**: Add **LIBS="-lcrypto -lssl -lz"** to your *./configure* call.
