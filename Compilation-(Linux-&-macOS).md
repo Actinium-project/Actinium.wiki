@@ -14,6 +14,18 @@
 
 **A**: You're probably missing the **libcap-dev** and **libseccomp-dev** libraries. Also, add **LIBS="-lcap -lseccomp"** to your `./configure` command.
 
+---
+
+**Q**: *I can't build a DMG under macOS. The deploy script says it's missing the `libc++.1.dylib`.*
+
+**A**: `sudo install_name_tool -change @rpath/libc++.1.dylib /usr/lib/libc++.1.dylib src/qt/Actinium-qt`
+
+---
+
+**Q**: *I can't compile Actinium-qt under macOS. The configuration script is missing openssl, libevent and crypto libraries.*
+
+**A**: `./configure --disable-shared --with-gui=qt5 LDFLAGS="-L/usr/local/opt/openssl@1.1/lib -lcrypto -lssl -lz -levent" CPPFLAGS="-I/usr/local/opt/openssl@1.1/include"`
+
 ----
 
 **Q**: I'm getting errors like 
